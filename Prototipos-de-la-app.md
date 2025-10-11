@@ -10,6 +10,11 @@
 
 <img width="780" height="1768" alt="screen" src="https://github.com/user-attachments/assets/1c6f7923-2fe4-49e6-95cb-acf3681a4ba6" />
 
+## Detalle de Artista:
+
+<img width="780" height="2428" alt="screen" src="https://github.com/user-attachments/assets/39c18976-b32a-4cdd-8426-f22af9cd22ad" />
+
+
 ## Lista de coleccionistas:
 
 <img width="780" height="1768" alt="screen" src="https://github.com/user-attachments/assets/380ff514-5ce3-4dfd-9f5f-7c76cddfaa6f" />
