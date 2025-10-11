@@ -4,4 +4,4 @@
 
 ## 🟧 Fase de inicio
 - **Semana 1**
-- [Historias de usuario](./Listado-de-Historias-de-Usuario)
+ - [Historias de usuario](./Listado-de-Historias-de-Usuario)
