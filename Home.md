@@ -1,4 +1,4 @@
-# Grupo ??
+# Grupo 08
 
 Bienvenido a la Wiki del MISW-4203-Vinilos
 
