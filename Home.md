@@ -15,7 +15,7 @@ Bienvenido a la Wiki del MISW-4203-Vinilos
 
 ## 🕞 Franja de Reunion
 
-El equipo ha acordado reunirse los Lunes a las 7:00pm
+El equipo ha acordado reunirse los **Lunes a las 7:00pm**
 
 ## 🏁 Reglas de equipo de Trabajo
 
