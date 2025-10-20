@@ -1,5 +1,7 @@
+# Bitácoras
+
 - Bitácora Semana 1
-- Bitácora Semana 2
+## Bitácora Semana 2
 
 https://github.com/user-attachments/assets/836c898c-9e40-4bbd-bad3-1ee4672e3d37
 
