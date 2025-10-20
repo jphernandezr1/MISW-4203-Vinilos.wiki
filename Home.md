@@ -13,11 +13,11 @@ Bienvenido a la Wiki del MISW-4203-Vinilos
 |Nixon Fernando Ortiz Suarez | nf.ortiz@uniandes.edu.co| 
 |Juan David Castañeda Aguirre| jd.castanedaa1@uniandes.edu.co|
 
-## Horario Lunes
+## 🕞 Franja de Reunion
 
 El equipo ha acordado reunirse los Lunes a las 7:00pm
 
-## Reglas de equipo de Trabajo
+## 🏁 Reglas de equipo de Trabajo
 
 
 ### 1. **Comunicación Clara y Constante**
