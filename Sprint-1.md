@@ -1,1 +1,3 @@
-# Sprint 1
+## Estrategia de pruebas
+
+## Documentos de arquitectura
