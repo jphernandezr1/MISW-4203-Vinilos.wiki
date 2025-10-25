@@ -8,7 +8,11 @@ https://github.com/user-attachments/assets/3f5f752f-2729-433d-a042-12ab0b5552c4
 https://github.com/user-attachments/assets/836c898c-9e40-4bbd-bad3-1ee4672e3d37
 
 
-- Bitácora Semana 3
+## Bitácora Semana 3
+
+https://github.com/user-attachments/assets/acfab947-4783-4fa5-9079-2bd044de5e4d
+
+
 - Bitácora Semana 4
 - Bitácora Semana 5
 - Bitácora Semana 6
