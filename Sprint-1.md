@@ -1,8 +1,10 @@
 ## Estrategia de pruebas
 
-### Aplicación Bajo Pruebas
-**Nombre de la Aplicación**: Vinilos
-**Versión**: 1.0.0
+### Aplicación Bajo Pruebas 
+
+**Nombre de la Aplicación**: Vinilos. 
+**Versión**: 1.0.0. 
+
 **Descripción**:
 
 Vinilos es una aplicación Android que permite a los usuarios listar y crear álbumes musicales, listar y crear coleccionistas, ver el detalle de cada uno y agregar tracks a los álbumes. Su propósito es ofrecer una experiencia fluida para la gestión de colecciones musicales, combinando persistencia local y sincronización remota según la arquitectura MVVM. 
@@ -28,16 +30,16 @@ Vinilos es una aplicación Android que permite a los usuarios listar y crear ál
 
 ### Duración y Distribución del Esfuerzo 
 
-**Duración total**: 3 sprints de 2 semanas cada uno (6 semanas).
+**Duración total**: 3 sprints de 2 semanas cada uno (6 semanas).  
 **Capacidad total**: 4 integrantes × 4 horas/semana × 6 semanas = 96 horas-persona.
 
 ### Distribucion de los Sprints
 
 Sprint | Actividades Principales | Recursos
--- | -- | --
-Sprint 1 | - Configuración del entorno de pruebas local en los computadores personales. - Configuración del repositorio de código y proyecto Espresso.- Ejecución de pruebas manuales exploratorias iniciales para entender el flujo de la app.- Diseño de los primeros casos de prueba E2E para flujos de creación y listado de álbumes. | 4 integrantes × 4 h/semana
-Sprint 2 | - Ampliación de pruebas E2E con Espresso, cubriendo flujo de coleccionistas y detalle de álbumes.- Ejecución de pruebas automáticas de estabilidad con Firebase Test Lab (Monkey).- Registro y priorización de defectos detectados.- Validación de regresiones manuales. | 4 integrantes × 4 h/semana
-Sprint 3 | - Refinamiento de scripts E2E para cubrir integración entre álbumes y tracks.- Ejecución de pruebas de cierre y regresión manual.- Consolidación de resultados, métricas y documentación de hallazgos.- Presentación del informe final de pruebas. | 4 integrantes × 4 h/semana
+:-- | -- | --
+Sprint 1 |<ul> <li> Configuración del entorno de pruebas local en los computadores personales.</li> <li> Configuración del repositorio de código y proyecto Espresso. </li> <li> Ejecución de pruebas manuales exploratorias iniciales para entender el flujo de la app. </li> <li>Diseño de los primeros casos de prueba E2E para flujos de creación y listado de álbumes.</li> </ul>| 4 integrantes × 4 h/semana
+Sprint 2 | <ul> <li> Ampliación de pruebas E2E con Espresso, cubriendo flujo de coleccionistas y detalle de álbumes. </li> <li> Ejecución de pruebas automáticas de estabilidad con Firebase Test Lab (Monkey). </li> <li> Registro y priorización de defectos detectados. </li>  <li> Validación de regresiones manuales.</li> </ul> | 4 integrantes × 4 h/semana
+Sprint 3 | <ul> <li> Refinamiento de scripts E2E para cubrir integración entre álbumes y tracks. </li> <li>Ejecución de pruebas de cierre y regresión manual.</li> <li> Consolidación de resultados, métricas y documentación de hallazgos. </li> <li> Presentación del informe final de pruebas.</li> <ul> | 4 integrantes × 4 h/semana
 
 
 ### Presupuesto pruebas
