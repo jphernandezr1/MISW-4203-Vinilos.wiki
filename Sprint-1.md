@@ -7,7 +7,7 @@
 
 **Descripción**:
 
-Vinilos es una aplicación Android que permite a los usuarios listar y crear álbumes musicales, listar y crear coleccionistas, ver el detalle de cada uno y agregar tracks a los álbumes. Su propósito es ofrecer una experiencia fluida para la gestión de colecciones musicales, combinando persistencia local y sincronización remota según la arquitectura MVVM. 
+Vinilos es una aplicación para Android que permite a los usuarios listar y crear álbumes musicales, listar y crear coleccionistas, ver el detalle de cada uno y agregar tracks a los álbumes. Su propósito es ofrecer una experiencia fluida para la gestión de colecciones musicales, haciendo uso de la arquitectura MVVM. 
 
 **Funcionalidades Core**:
 * Listar y crear álbumes.
@@ -66,6 +66,3 @@ Sistema | Exploratoria | Manual | 1, 2, 3, 6
 Sistema | Caja Negra | Monkey Tests (Firebase Test Lab) | 3, 5
 
 
-
-
-## Documentos de arquitectura
