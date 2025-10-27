@@ -146,3 +146,191 @@ Existe un coleccionista sin álbumes registrados.
 - El mensaje se muestra centrado y legible.  
 - No se muestran rejillas vacías ni elementos erróneos.  
 - La aplicación permanece estable y permite volver al listado de coleccionistas.
+
+
+
+#  HU007 – Crear un álbum
+
+**Descripción:**  
+Como **coleccionista**, quiero **agregar un álbum al listado** para **ampliar mi colección musical**.
+
+---
+
+## Escenario 1: Registro exitoso de un álbum
+
+**Objetivo:**  
+Verificar que el sistema permita crear un nuevo álbum cuando todos los campos obligatorios se completan correctamente.
+
+**Precondiciones:**  
+- El coleccionista tiene una sesión activa.  
+- El sistema cuenta con un formulario de creación de álbum.  
+
+**Pasos:**  
+1. Ingresar a la opción “Crear álbum” desde el menú o perfil del coleccionista.  
+2. Completar los campos: **nombre**, **artista**, **año**, **género** y **portada**.  
+3. Hacer clic en el botón **Guardar**.
+
+**Resultado esperado:**  
+- El álbum se registra correctamente en el sistema.  
+- Se muestra un mensaje de confirmación:  
+  > “Álbum creado exitosamente.”  
+- El nuevo álbum aparece en el listado general de álbumes.
+
+**Casos de aceptación:**  
+- Todos los campos ingresados se guardan correctamente.  
+- El mensaje de éxito se visualiza claramente.  
+- El álbum se visualiza inmediatamente en la lista.
+
+---
+
+##  Escenario 2: Validación de campos obligatorios
+
+**Objetivo:**  
+Comprobar que el sistema muestre mensajes de error cuando se intenta guardar un álbum sin completar los campos requeridos.
+
+**Precondiciones:**  
+El usuario accede al formulario de creación de álbum.
+
+**Pasos:**  
+1. Ingresar a la vista “Crear álbum”.  
+2. Dejar uno o más campos obligatorios vacíos.  
+3. Hacer clic en **Guardar**.
+
+**Resultado esperado:**  
+- El sistema no permite guardar el álbum.  
+- Se muestra un mensaje de error, por ejemplo:  
+  > “Por favor, complete todos los campos obligatorios.”
+
+**Casos de aceptación:**  
+- Los mensajes de error son claros y específicos.  
+- El usuario puede corregir los datos y volver a intentar.  
+- No se crea ningún registro incompleto.
+
+---
+
+##  Escenario 3: Prevención de álbumes duplicados
+
+**Objetivo:**  
+Verificar que el sistema no permita crear un álbum con el mismo nombre y artista que uno existente.
+
+**Precondiciones:**  
+Existe en el sistema un álbum registrado con el mismo **nombre** y **artista**.
+
+**Pasos:**  
+1. Ingresar a “Crear álbum”.  
+2. Introducir los mismos datos de nombre y artista que un álbum existente.  
+3. Hacer clic en **Guardar**.
+
+**Resultado esperado:**  
+- El sistema rechaza la creación del álbum duplicado.  
+- Se muestra un mensaje de advertencia, por ejemplo:  
+  > “Ya existe un álbum con este nombre y artista.”
+
+**Casos de aceptación:**  
+- No se permite guardar duplicados.  
+- Los datos previos del formulario permanecen visibles para su corrección.  
+- El mensaje de error es claro y visible.
+
+# HU008 – Asociar tracks con un álbum
+
+**Descripción:**  
+Como **coleccionista**, quiero **agregar tracks a un álbum** para **actualizar el catálogo y detallar la información musical de mi colección.**
+
+---
+
+## Escenario 1: Adición exitosa de tracks a un álbum
+
+**Objetivo:**  
+Verificar que el sistema permita asociar uno o varios tracks a un álbum existente.
+
+**Precondiciones:**  
+- Existen álbumes registrados en el sistema.  
+- El usuario tiene acceso a la opción “Agregar tracks”.
+
+**Pasos:**  
+1. Seleccionar un álbum del listado.  
+2. Ingresar a la opción “Agregar tracks”.  
+3. Completar los campos: **título**, **duración** y **número de pista**.  
+4. Hacer clic en **Guardar**.
+
+**Resultado esperado:**  
+- Los tracks se asocian correctamente al álbum.  
+- Se muestra un mensaje de confirmación:  
+  > “Tracks agregados correctamente al álbum.”  
+- Los tracks aparecen en la sección de detalle del álbum.
+
+**Casos de aceptación:**  
+- Cada track muestra su título, duración y número.  
+- Los datos quedan guardados correctamente.  
+- Se actualiza la lista de tracks del álbum sin errores.
+
+---
+
+## Escenario 2: Prevención de tracks duplicados
+
+**Objetivo:**  
+Comprobar que el sistema no permita agregar tracks con el mismo título o número de pista dentro del mismo álbum.
+
+**Precondiciones:**  
+El álbum seleccionado ya contiene al menos un track registrado.
+
+**Pasos:**  
+1. Intentar agregar un nuevo track con el mismo **título** o **número de pista** que otro existente en el mismo álbum.  
+2. Hacer clic en **Guardar**.
+
+**Resultado esperado:**  
+- El sistema impide la creación del track duplicado.  
+- Se muestra un mensaje de error:  
+  > “Ya existe un track con ese título o número de pista en este álbum.”
+
+**Casos de aceptación:**  
+- No se registran duplicados.  
+- El mensaje de error es claro.  
+- La interfaz sigue disponible para corrección.
+
+---
+
+## Escenario 3: Manejo de errores o datos incompletos
+
+**Objetivo:**  
+Verificar que el sistema gestione adecuadamente errores o campos vacíos al agregar tracks.
+
+**Precondiciones:**  
+El usuario está en la vista “Agregar tracks”.
+
+**Pasos:**  
+1. Dejar uno o más campos sin completar.  
+2. Hacer clic en **Guardar**.
+
+**Resultado esperado:**  
+- El sistema muestra un mensaje de validación:  
+  > “Complete todos los campos antes de continuar.”  
+- No se guarda ningún track.
+
+**Casos de aceptación:**  
+- Los mensajes de validación se muestran en el mismo formulario.  
+- No se alteran los datos ya ingresados.  
+- El sistema no presenta fallas.
+
+---
+
+## 🎧 Escenario 4: Visualización de tracks en el detalle del álbum
+
+**Objetivo:**  
+Comprobar que los tracks asociados se muestren correctamente dentro del detalle del álbum.
+
+**Precondiciones:**  
+El álbum tiene tracks previamente registrados.
+
+**Pasos:**  
+1. Ingresar a la vista de detalle de un álbum.  
+2. Observar la sección “Tracks”.
+
+**Resultado esperado:**  
+- Se listan todos los tracks asociados, mostrando su **número**, **título** y **duración**.  
+- La vista no presenta errores ni espacios vacíos.
+
+**Casos de aceptación:**  
+- La lista refleja los datos almacenados.  
+- Se mantiene la consistencia visual con el resto de la aplicación.  
+- El usuario puede regresar fácilmente al listado de álbumes.
