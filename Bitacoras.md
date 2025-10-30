@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/836c898c-9e40-4bbd-bad3-1ee4672e3d37
 https://github.com/user-attachments/assets/acfab947-4783-4fa5-9079-2bd044de5e4d
 
 
-- Bitácora Semana 4
+## Bitácora Semana 4
 
 https://github.com/user-attachments/assets/e1fcbdc6-5783-4fe8-8174-68eb9f49d81e
 
