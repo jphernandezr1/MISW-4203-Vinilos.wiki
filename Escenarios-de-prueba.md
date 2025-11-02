@@ -1,3 +1,17 @@
+# Historias de Usuario (HUs)
+
+## Tabla de contenidos
+
+- [HU002 – Consultar la información detallada de un álbum](#hu002--consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum)
+- [HU003 – Consultar listado de artistas](#hu003--consultar-listado-de-artistas)
+- [HU004 – Consultar detalle de artista](#hu004--consultar-detalle-de-artista)
+- [HU005 – Listar Collectors](#hu005--listar-collectors)
+- [HU006 – Consultar información detallada de coleccionista](#hu006--consultar-informaci%C3%B3n-detallada-de-coleccionista)
+- [HU007 – Crear un álbum](#hu007--crear-un-%C3%A1lbum)
+- [HU008 – Asociar tracks con un álbum](#hu008--asociar-tracks-con-un-%C3%A1lbum)
+
+---
+
 # HU002 – Consultar la información detallada de un álbum
 
 ## Escenario 1: Visualización completa del detalle de un álbum estándar
