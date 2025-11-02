@@ -1,4 +1,4 @@
-# Historias de Usuario (HUs)
+# Escenario de Prueba de las Historias de Usuario (HUs)
 
 ## Tabla de contenidos
 
