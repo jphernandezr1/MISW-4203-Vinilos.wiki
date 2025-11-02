@@ -16,7 +16,7 @@ Vinilos es una aplicación para Android que permite a los usuarios listar y crea
 * Listar y crear coleccionistas.
 * Ver el detalle de cada coleccionista.
 
-### Diagramas. 
+### [Diagramas](./Diagramas). 
 
 
 ### Objetivos
