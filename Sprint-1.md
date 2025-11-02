@@ -1,9 +1,15 @@
 ## Estrategia de pruebas
 
+En el primer sprint realizaremos las siguientes Historias de Usuario: 
+
+1. HU001 Consultar catalogo de albumes.
+2. HU00
+3. HU005 Consultar lista Collectors.
+
 ### Aplicación Bajo Pruebas 
 
 **Nombre de la Aplicación**: Vinilos. 
-**Versión**: 1.0.0. 
+**Versión**: 0.0.1 
 
 **Descripción**:
 
