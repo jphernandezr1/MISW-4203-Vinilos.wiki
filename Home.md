@@ -6,12 +6,12 @@ Bienvenido a la Wiki del MISW-4203-Vinilos
 
 ## 👥 Equipo de desarrollo 
 
-| Nombre | Correo |
-|--------|--------|
-|Juan Hernández | jp.hernandezr1@uniandes.edu.co |
-|Esteban Leal Barrios | e.leal1@uniandes.edu.co |
-|Nixon Fernando Ortiz Suarez | nf.ortiz@uniandes.edu.co| 
-|Juan David Castañeda Aguirre| jd.castanedaa1@uniandes.edu.co|
+| Nombre | Correo | Código Estudiante |
+|--------|--------|-------------------|
+|Juan Hernández | jp.hernandezr1@uniandes.edu.co | 201912855 |
+|Esteban Leal Barrios | e.leal1@uniandes.edu.co | 202426118 |
+|Nixon Fernando Ortiz Suarez | nf.ortiz@uniandes.edu.co| 201616265 |
+|Juan David Castañeda Aguirre| jd.castanedaa1@uniandes.edu.co| 202425940 |
 
 ## 🕞 Franja de Reunion
 
