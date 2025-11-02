@@ -13,7 +13,6 @@ No hay precondición.
 2. Seleccionar un álbum con información completa (sin colaboradores múltiples).
 3. Esperar a que cargue la página de detalle del álbum.
 
-
 **Resultados esperados:**
 * Se muestra la portada del álbum.
 * Se muestra el título del álbum.
@@ -181,7 +180,112 @@ Existe al menos un artista en la lista y el sistema permite registrar nuevos art
 - No se generan duplicados ni errores de carga.
 
 ---
+# HU004- Consultar detalle de artista
 
+## Escenario 1: Visualización completa del perfil de un artista estándar
+
+**Objetivo:**
+Verificar que un usuario visitante visualiza todos los metadatos requeridos del artista al acceder a su perfil.
+
+**Precondición:**
+ No hay precondición.
+
+**Pasos:**
+1. Navegar al catálogo o usar la búsqueda de artistas.
+2. Seleccionar un artista con información completa.
+3. Esperar a que cargue la página de detalle del artista.
+
+**Resultados esperados:**
+* Se muestra la imagen/foto del artista con texto alternativo accesible.
+* Se muestra el nombre artístico.
+* Se muestra la biografía/semblanza.
+* Se muestran los géneros musicales asociados.
+* Se muestran los años de actividad (p. ej., 2008–presente).
+* Se muestra el país/ciudad de origen.
+* Se muestran los enlaces oficiales (sitio web, redes, plataformas), que abren en una nueva pestaña/ventana.
+* Se muestra la discografía destacada y/o contenidos relacionados (si aplica).
+
+**Casos de aceptación:**
+
+CA1: Campos obligatorios visibles: imagen con alt text, nombre, géneros, país/ciudad, años de actividad, biografía, enlaces oficiales.
+
+CA2: Los enlaces oficiales usan target="_blank" o conducta equivalente y no rompen la navegación del sitio.
+
+CA3: Los datos corresponden al artista seleccionado (consistencia con catálogo/búsqueda).
+
+CA4: Cumplimiento básico de accesibilidad: texto alternativo no vacío, estructura semántica legible por lectores de pantalla.
+
+CA5: La página carga sin errores visibles y mantiene el layout estable (sin saltos acumulativos notables).
+
+## Escenario 2: Artista con múltiples géneros y alias/nombres alternativos
+
+**Objetivo:**  
+
+Validar que se muestren correctamente todos los géneros asociados y los alias (nombres alternativos) cuando existen.
+
+**Precondición:** 
+
+Existe un artista con múltiples géneros y al menos un alias/nombre alternativo configurado en metadatos.
+
+**Pasos:**
+
+1. Acceder al perfil del artista mediante enlace directo.
+2. Ubicar la sección de “Géneros” y la de “Alias” o “Nombres alternativos”.
+3. Verificar la visualización completa y sin truncamientos.
+
+**Resultados esperados:**
+
+* Los géneros se muestran en su totalidad (chips/etiquetas o lista), sin pérdida de información.
+* Los alias/nombres alternativos aparecen listados y diferenciados del nombre principal.
+* En dispositivos móviles, la visualización mantiene legibilidad (wrapping, scroll horizontal controlado o opción “ver más”).
+
+**Casos de aceptación:**
+
+CA1: Todos los géneros configurados para el artista están visibles y distinguibles; no se colapsan sin control ni se cortan.
+
+CA2: Los alias aparecen en una sección o etiqueta separada del nombre principal; no sustituyen el nombre artístico por defecto.
+
+CA3: En mobile, la lista de géneros/alias no desborda el contenedor; se permite expansión o scroll accesible.
+
+CA4: No hay duplicados ni alias vacíos; se maneja capitalización consistente.
+
+CA5: Los alias son indexables/enlazables si la plataforma lo soporta (opcional).
+
+## Escenario 3: Enlaces oficiales, métricas y contenidos relacionados con manejo de campos opcionales
+
+**Objetivo:** 
+
+Confirmar que los enlaces oficiales abren en nueva pestaña, que las métricas y contenidos relacionados se muestran cuando existen, y que la ausencia de 
+campos opcionales no afecta los obligatorios.
+
+**Precondición:** 
+
+Existe un artista con enlaces oficiales configurados; no tiene métricas cargadas y su discografía destacada está parcialmente disponible.
+
+**Pasos:**
+
+1. Abrir la página de detalle del artista desde búsqueda.
+2. Localizar la sección de “Enlaces oficiales” y probar al menos dos enlaces (sitio web y una red social).
+3. Revisar la sección de “Métricas” y “Discografía destacada/Colaboraciones”.
+
+**Resultados esperados:**
+* Cada enlace oficial abre en una nueva pestaña/ventana y tiene indicación visual/aria de apertura externa.
+* Si no hay métricas, se muestra un estado informativo (“Sin métricas disponibles”) sin afectar el layout.
+* La discografía destacada muestra los elementos disponibles; si faltan, se indica claramente o se oculta la sección sin dejar espacios vacíos.
+* Colaboraciones y contenidos relacionados se muestran si existen; de lo contrario, se maneja como opcional.
+
+**Casos de aceptación:**
+CA1: Enlaces oficiales con rel="noopener noreferrer" (o equivalente) y feedback de foco/hover accesible.
+
+CA2: La ausencia de métricas no genera errores, placeholders engañosos ni valores por defecto como “0” si no aplica.
+
+CA3: Las tarjetas de discografía/colaboraciones cargan con imagen, título y rol/participación cuando aplique; si una imagen falta, se muestra un placeholder con alt apropiado.
+
+CA4: No se rompe la jerarquía visual: secciones opcionales ocultas no dejan huecos grandes ni saltos.
+
+CA5: Accesibilidad: enlaces con etiqueta visible o aria-label descriptiva (p. ej., “Abrir Instagram de [Artista] en nueva pestaña”).
+
+---
 # HU006 – Consultar información detallada de coleccionista
 
 **Descripción:**  
