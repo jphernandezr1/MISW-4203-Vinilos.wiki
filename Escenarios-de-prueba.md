@@ -2,6 +2,7 @@
 
 ## Tabla de contenidos
 
+- [HU001 – Listar el catálogo de álbumes](#hu001--listar-el-cat%C3%A1logo-de-%C3%A1lbumes)
 - [HU002 – Consultar la información detallada de un álbum](#hu002--consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum)
 - [HU003 – Consultar listado de artistas](#hu003--consultar-listado-de-artistas)
 - [HU004 – Consultar detalle de artista](#hu004--consultar-detalle-de-artista)
@@ -9,6 +10,151 @@
 - [HU006 – Consultar información detallada de coleccionista](#hu006--consultar-informaci%C3%B3n-detallada-de-coleccionista)
 - [HU007 – Crear un álbum](#hu007--crear-un-%C3%A1lbum)
 - [HU008 – Asociar tracks con un álbum](#hu008--asociar-tracks-con-un-%C3%A1lbum)
+
+---
+
+# HU001 – Listar el catálogo de álbumes
+
+## Escenario 1: Visualización del catálogo
+
+**Objetivo:**
+Verificar que un usuario (visitante) pueda ver el catálogo de álbumes con la información básica por Card.
+
+**Precondiciones:**
+Existen álbumes registrados en el Backend Vinyls.
+
+**Pasos:**
+
+1. Navegar a la sección "Catalog" en la aplicación.
+2. Observar el grid de tarjetas de álbumes cargadas.
+
+**Resultado esperado:**
+
+- Cada tarjeta muestra la portada, título del álbum.
+- Las tarjetas son clicables y llevan al detalle del álbum (HU002).
+- El número de resultados visibles por página o pantalla se ajusta a la pantalla del dispositivo móvil.
+
+**Casos de aceptación:**
+
+CA1: Cada tarjeta contiene portada, y título.
+
+CA2: Las tarjetas son accesibles (alt en imágenes, roles/labels) y clicables.
+
+CA3: La información corresponde a los datos almacenados (consistencia con backend).
+
+---
+
+# HU002 – Consultar la información detallada de un álbum
+
+## Escenario 1: Visualización completa del detalle de un álbum estándar
+
+**Objetivo:**
+Verificar que un usuario visitante puede visualizar todos los metadatos requeridos del álbum seleccionado desde el catálogo.
+
+**Precondición:**
+No hay precondición.
+
+**Pasos:**
+
+1. Navegar al catálogo de álbumes.
+2. Seleccionar un álbum con información completa (sin colaboradores múltiples).
+3. Esperar a que cargue la página de detalle del álbum.
+
+**Resultados esperados:**
+
+- Se muestra la portada del álbum.
+- Se muestra el título del álbum.
+- Se muestra el/los artista(s) principales del álbum.
+- Se muestra el año de lanzamiento.
+- Se muestran los géneros asociados.
+- Se muestra la lista de canciones; cada pista incluye su duración.
+- Se muestra la duración total del álbum.
+- Se muestra la descripción/sinopsis.
+- Se muestra el sello discográfico.
+- Se muestra el número total de pistas.
+- Si existe calificación promedio, se muestra; si no existe, se omite o se indica “sin calificación”.
+- Se muestra la disponibilidad en plataformas (p. ej., Spotify, Apple Music), si aplica.
+
+**Casos de aceptación:**
+
+CA1: Todos los campos obligatorios están presentes y visibles: portada, título, artista(s), año, género(s), lista de canciones con duración por pista, duración total, descripción/sinopsis, sello discográfico, número de pistas.
+
+CA2: Los datos mostrados corresponden al álbum seleccionado (consistencia de título/portada/artista vs. catálogo).
+
+CA3: Las duraciones por pista suman la duración total del álbum (tolerancia de redondeo ±1 segundo).
+
+CA4: Si no hay calificación, el componente de rating no bloquea la visualización (manejo de nulos).
+
+CA5: La página carga sin errores visibles y en menos de 3 segundos bajo condiciones normales.
+
+
+## Escenario 2: Álbum con múltiples colaboradores y roles por pista
+
+**Objetivo:**
+Validar que, para álbumes con colaboradores múltiples, se muestren todos los artistas y sus roles por pista y/o a nivel de álbum.
+
+**Precondición:**
+Existe un álbum con colaboradores múltiples y metadatos de roles por pista (p. ej., principal, featuring, productor).
+
+**Pasos:**
+
+1. Acceder al álbum mediante enlace directo a su página de detalle.
+2. Desplazarse a la sección de “Lista de canciones”.
+3. Expandir/visualizar los detalles de una pista que tenga colaboradores.
+
+**Resultados esperados:**
+
+- En la cabecera del álbum se listan los artistas principales a nivel de álbum (si aplica).
+- En cada pista con colaboradores se muestran todos los artistas asociados y su rol específico: principal, featuring, productor u otros.
+- Si un rol aplica a nivel de álbum (p. ej., productor general), se muestra a nivel global y no se duplica innecesariamente en cada pista.
+- La presentación de roles es clara y diferenciada (por texto o etiquetas).
+
+**Casos de aceptación:**
+
+CA1: Para pistas con “featuring”, el artista invitado aparece etiquetado como “featuring” o “feat.” junto al artista principal de la pista.
+
+CA2: Los productores por pista aparecen etiquetados como “productor” y son distinguibles de artistas principales.
+
+CA3: Si un colaborador aplica a todo el álbum (p. ej., productor ejecutivo), se muestra una sola vez a nivel de álbum.
+
+CA4: No se omite ningún colaborador registrado en los metadatos y no hay duplicados inconsistentes.
+
+CA5: El diseño mantiene legibilidad en dispositivos móviles (wrapping/truncado con tooltip o expansión).
+
+
+## Escenario 3: Disponibilidad en plataformas y manejo de metadatos opcionales
+
+**Objetivo:**
+Confirmar que se muestra correctamente la disponibilidad en plataformas y que los metadatos opcionales (p. ej., calificación promedio) se manejan de forma robusta.
+
+**Precondición:**
+Existe un álbum con disponibilidad parcial en plataformas y sin calificación promedio registrada.
+
+**Pasos:**
+
+1. Abrir la página de detalle del álbum desde el catálogo.
+2. Ubicar la sección de “Disponibilidad en plataformas”.
+3. Verificar la visualización del componente de calificación.
+
+**Resultados esperados:**
+
+- Se muestran las plataformas en las que el álbum está disponible, con iconos o nombres de la plataforma.
+- Las plataformas no disponibles no se muestran o aparecen deshabilitadas con estado claro (p. ej., “No disponible”).
+- El componente de calificación indica “Sin calificación” o no se muestra, sin generar espacios vacíos antiestéticos ni errores.
+- El resto de metadatos obligatorios permanece visible y correcto.
+
+**Casos de aceptación:**
+
+CA1: Al menos una plataforma disponible aparece con enlace o etiqueta activa; las no disponibles no son clicables y están claramente diferenciadas.
+
+CA2: La ausencia de calificación no rompe el layout ni muestra valores por defecto engañosos (p. ej., 0.0/5 si no aplica).
+
+CA3: Si se intenta interactuar con una plataforma no disponible, no se produce navegación y se muestra un estado informativo (tooltip o mensaje).
+
+CA4: Todos los campos obligatorios siguen presentes pese a la ausencia de campos opcionales.
+
+CA5: Accesibilidad: los iconos de plataformas tienen texto alternativo o labels legibles por lectores de pantalla.
+
 
 ---
 
