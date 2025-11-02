@@ -299,7 +299,95 @@ CA4: No se rompe la jerarquía visual: secciones opcionales ocultas no dejan hue
 
 CA5: Accesibilidad: enlaces con etiqueta visible o aria-label descriptiva (p. ej., “Abrir Instagram de [Artista] en nueva pestaña”).
 
+--- 
+# HU005 – Listar Collectors
+
+**Descripción:**
+Como usuario visitante quiero ver el listado de coleccionistas para conocer sus nombres y usernames y así poder identificar cuentas y explorar sus colecciones.
+
 ---
+
+## Escenario 1: Visualización del listado de coleccionistas
+
+**Objetivo:**
+Verificar que al ingresar a la pantalla se muestren correctamente los coleccionistas disponibles.
+
+**Precondiciones:**
+Existen coleccionistas registrados en el sistema.
+
+**Pasos:**
+
+1. Ingresar a la opción “Coleccionistas” desde el menú principal o sección correspondiente.
+2. Observar la lista que se despliega en pantalla.
+
+**Resultado esperado:**
+
+- Se muestran los coleccionistas disponibles con su **nombre** y **username** (ej: Nombre Completo — @username).
+- Si no hay coleccionistas registrados, debe aparecer el mensaje: “No hay coleccionistas disponibles en este momento”.
+
+**Casos de aceptación:**
+
+- CA1: Cada coleccionista en la lista muestra el nombre y el username legible y correctamente formateado.
+- CA2: El sistema no presenta errores al cargar la lista.
+- CA3: Si la lista está vacía, se muestra el mensaje de estado vacío y no se muestran elementos nulos.
+- CA4: El username es único y clicable para navegar al detalle del coleccionista (HU006).
+- CA5: En mobile, la lista mantiene legibilidad (wrapping/truncado con tooltip o expansión si hace falta).
+
+---
+
+## Escenario 2: Navegación al detalle del coleccionista
+
+**Objetivo:**
+Comprobar que el usuario pueda acceder al detalle de un coleccionista desde el listado.
+
+**Precondiciones:**
+Existen coleccionistas registrados con información detallada asociada.
+
+**Pasos:**
+
+1. Ingresar a la vista de “Listado de coleccionistas”.
+2. Hacer clic en el nombre o username de uno de los coleccionistas.
+
+**Resultado esperado:**
+
+- El sistema abre la vista de detalle del coleccionista seleccionado (HU006).
+- La información del coleccionista se muestra correctamente.
+
+**Casos de aceptación:**
+
+- El clic sobre cualquier coleccionista dirige a su pantalla de detalle.
+- La navegación es fluida y sin errores.
+- Se mantiene la consistencia visual entre pantallas.
+
+---
+
+## Escenario 3: Actualización dinámica de la lista
+
+**Objetivo:**
+Verificar que, al agregarse un nuevo coleccionista, la lista se actualice sin necesidad de reiniciar la aplicación.
+
+**Precondiciones:**
+Existe al menos un coleccionista en la lista y el sistema permite registrar nuevos coleccionistas.
+
+**Pasos:**
+
+1. Ingresar al listado de coleccionistas.
+2. Registrar un nuevo coleccionista (mediante la funcionalidad correspondiente).
+3. Regresar a la pantalla de listado.
+
+**Resultado esperado:**
+
+- El nuevo coleccionista aparece en la lista.
+- No se requiere recargar manualmente la vista; la actualización ocurre automáticamente o mediante refrescar la vista.
+
+**Casos de aceptación:**
+
+- La lista se actualiza dinámicamente o tras una recarga automática.
+- El nuevo coleccionista aparece con su nombre y username correctos.
+- No se generan duplicados ni errores de carga.
+
+---
+
 # HU006 – Consultar información detallada de coleccionista
 
 **Descripción:**  
