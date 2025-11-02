@@ -6,6 +6,8 @@ En el primer sprint realizaremos las siguientes Historias de Usuario:
 2. HU00
 3. HU005 Consultar lista Collectors.
 
+--- 
+
 ### Aplicación Bajo Pruebas 
 
 **Nombre de la Aplicación**: Vinilos. 
