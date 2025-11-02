@@ -11,5 +11,6 @@
 
 - [Sprint 1](./Sprint-1)
     -  [Escenarios de Prueba](./Escenarios-de-prueba)
+    -  [Diagramas](./Diagramas)
 - [Sprint 2](./Sprint-2)
 - [Sprint 3](./Sprint-3)
