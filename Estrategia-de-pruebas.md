@@ -1,8 +1,5 @@
-## Estrategia de pruebas
 
---- 
-
-### Aplicación Bajo Pruebas 
+## Aplicación Bajo Pruebas 
 
 **Nombre de la Aplicación**: Vinilos. 
 **Versión**: 0.0.1 
@@ -18,10 +15,10 @@ Vinilos es una aplicación para Android que permite a los usuarios listar y crea
 * Listar y crear coleccionistas.
 * Ver el detalle de cada coleccionista.
 
-### [Diagramas](./Diagramas). 
+## [Diagramas](./Diagramas). 
 
 
-### Objetivos
+## Objetivos
 1. Validar la creación y gestión de álbumes: Asegurar que los usuarios puedan listar, crear y consultar álbumes correctamente, incluyendo la adición de nuevos tracks.  
 1. Verificar la gestión de coleccionistas: Confirmar que los usuarios puedan listar, crear y consultar coleccionistas sin errores de persistencia o visualización.  
 1. Asegurar la consistencia de los datos: Validar que los datos mostrados en la interfaz sean consistentes con los almacenados en el modelo local.  
@@ -29,12 +26,12 @@ Vinilos es una aplicación para Android que permite a los usuarios listar y crea
 1. Ejecutar pruebas de robustez: Utilizar Firebase Test Lab (Monkey) para generar eventos aleatorios que validen la estabilidad de la app.
 1. Realizar pruebas manuales exploratorias: Detectar defectos no cubiertos por pruebas automatizadas y evaluar la experiencia del usuario final.
 
-### Duración y Distribución del Esfuerzo 
+## Duración y Distribución del Esfuerzo 
 
 **Duración total**: 3 sprints de 2 semanas cada uno (6 semanas).  
 **Capacidad total**: 4 integrantes × 4 horas/semana × 6 semanas = 96 horas-persona.
 
-### Distribucion de los Sprints
+## Distribucion de los Sprints
 
 Sprint | Actividades Principales | Recursos
 :-- | -- | --
@@ -58,7 +55,7 @@ No se utilizarán recursos en la nube salvo el acceso al Firebase Test Lab gratu
 No se contempla contratación de personal ni adquisición de infraestructura adicional.
 
 
-### TNT (Técnicas, Niveles y Tipos de Prueba)
+## TNT (Técnicas, Niveles y Tipos de Prueba)
 
 Nivel de Prueba | Tipo de Prueba | Técnica de Prueba | Objetivos Relacionados
 -- | -- | -- | --
