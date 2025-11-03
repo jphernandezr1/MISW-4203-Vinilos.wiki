@@ -10,6 +10,7 @@
 ## 🏃 Sprints 
 
 - [Sprint 1](./Sprint-1)
+    -  [Estrategia de Pruebas](./Estrategia-de-pruebas)
     -  [Escenarios de Prueba](./Escenarios-de-prueba)
     -  [Diagramas](./Diagramas)
 - [Sprint 2](./Sprint-2)
