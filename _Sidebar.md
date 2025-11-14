@@ -14,4 +14,5 @@
     -  [Escenarios de Prueba](./Escenarios-de-prueba)
     -  [Diagramas](./Diagramas)
 - [Sprint 2](./Sprint-2)
+    1. [Perfilamiento de la aplicación](./perfilamiento-de-la-aplicacion)
 - [Sprint 3](./Sprint-3)
