@@ -32,7 +32,7 @@ ID Dispositivo | Marca / Modelo | Memoria RAM | Sistema Operativo | CPU | Bater√
 
 | ID | Antes | Despu√©s | 
 | -- | ------ | ------ |  
-| 1. | <img width="2478" height="1057" alt="image" src="https://github.com/user-attachments/assets/2afe0279-64bb-4011-991d-cfa1276db9cc" /> | <img width="auto" height="921" alt="image" src="https://github.com/user-attachments/assets/e168f0d8-9c58-477f-8f21-4fcd6c5f1bf1" /> |
+| 1. | <img width="2478" height="1057" alt="image" src="https://github.com/user-attachments/assets/2afe0279-64bb-4011-991d-cfa1276db9cc" /> | <img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/e168f0d8-9c58-477f-8f21-4fcd6c5f1bf1" /> |
 
 
 ### Uso de CPU
