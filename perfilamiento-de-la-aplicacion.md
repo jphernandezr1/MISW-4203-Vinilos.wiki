@@ -43,9 +43,16 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 | -- | ------ | ------ | 
 | 1. | <img width="1410" height="147" alt="Screenshot 2025-11-15 at 9 29 30 PM" src="https://github.com/user-attachments/assets/3766f372-dbcd-4cf1-94b7-f5e4c33b9ba6" /> | WIP
 
+| ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
+| -- | ------ | ------ | 
+| 1. | 4%  | WIP
 
 ### Uso de Memoria
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
 | 1. | <img width="2253" height="551" alt="image" src="https://github.com/user-attachments/assets/5c4613ce-64fe-4e68-86fd-b3e83bbf3f5c" /> | WIP
+
+| ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
+| -- | ------ | ------ | 
+| 1. | 96 GiB | WIP
