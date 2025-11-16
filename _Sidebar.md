@@ -17,4 +17,5 @@
     1. [Perfilamiento de la aplicación](./perfilamiento-de-la-aplicacion)
     2. [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
     3. [Retrospectiva](./retrospectiva-iteracion-1)
+    4. [Estrategia de Pruebas](./Estrategia-de-pruebas-Sprint-2)
 - [Sprint 3](./Sprint-3)
