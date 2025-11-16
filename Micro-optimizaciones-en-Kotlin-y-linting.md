@@ -27,3 +27,6 @@ Después:
 * **Confirmación de Asincronía (Corrutinas):** Se verifica que la arquitectura del proyecto utiliza **corutinas de Kotlin** desde su concepción. Esto garantiza que las operaciones de larga duración (como llamadas de red o acceso a base de datos) no bloqueen el hilo principal (*main thread*), previniendo errores de tipo ANR (Application Not Responding).
 
 **[Link al network config adapter](https://github.com/jphernandezr1/MISW-4203-Vinilos/blob/main/vinyls/app/src/main/java/com/example/vinyls/network/NetworkServiceAdapter.kt)**
+
+**[Link al PR para la implementación del micro optimizaciones generales](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/50)**
+estas incluyen optimizacion para el manejo de estados, y de errores en diferentes lugares de la app, agregar un run time, para manejar la cache, y la memoria con mejor estado.
