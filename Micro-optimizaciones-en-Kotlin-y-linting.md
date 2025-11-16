@@ -19,7 +19,9 @@ Después:
 <img width="1215" height="812" alt="image" src="https://github.com/user-attachments/assets/8ebd6f68-5dac-4c37-8c91-dcf3e64f2311" />
 
 
-**[Link al PR](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/49)**
+**[Link al PR con cambios sugeridos por el Lint](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/49)**
+
+**[Link al PR para la implementación del Cache](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/51)**
 
 
 * **Confirmación de Asincronía (Corrutinas):** Se verifica que la arquitectura del proyecto utiliza **corutinas de Kotlin** desde su concepción. Esto garantiza que las operaciones de larga duración (como llamadas de red o acceso a base de datos) no bloqueen el hilo principal (*main thread*), previniendo errores de tipo ANR (Application Not Responding).
