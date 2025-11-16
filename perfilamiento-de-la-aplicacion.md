@@ -47,6 +47,11 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 | -- | ------ | ------ | 
 | 1. | 4%  | 1 % | 
 
+Es notable que después de la implementación de micro optimizaciones también optimiza el uso de CPU. Esta reducción se atribuye a dos factores clave:
+
+1.  Una disminución en el número de invocaciones a métodos.
+1.  La eliminación de librerías que no estaban en uso.
+
 ### Uso de Memoria
 
 | ID | Antes | Después | 
