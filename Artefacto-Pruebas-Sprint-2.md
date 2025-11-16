@@ -10,3 +10,6 @@
 1. [PA001 - Layout Lista de Collectors](./pa001-Layout-Lista-Collectors)
 1. [PA002 - Layout Detalle de Collector](./pa002-Detalle-Collector)
 1. [PA003 - Layout Lista de Artistas](./pa003-Layout-Lista-Artistas)
+1. [PA004 - Layout Lista de Albums](./pa003-Layout-Lista-Artistas)
+1. [PA005 - Layout Detalle de Album](./pa003-Layout-Lista-Artistas)
+
