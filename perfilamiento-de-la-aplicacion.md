@@ -45,7 +45,7 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
-| 1. | 4%  | WIP
+| 1. | 4%  | 1 % | 
 
 ### Uso de Memoria
 
@@ -55,4 +55,4 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. | 96 GiB | WIP
+| 1. | 96 GiB | 106 GiB | 
