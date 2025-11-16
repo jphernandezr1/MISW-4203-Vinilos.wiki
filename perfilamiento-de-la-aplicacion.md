@@ -41,7 +41,7 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="1410" height="147" alt="Screenshot 2025-11-15 at 9 29 30 PM" src="https://github.com/user-attachments/assets/3766f372-dbcd-4cf1-94b7-f5e4c33b9ba6" /> | WIP
+| 1. | <img width="1410" height="147" alt="Screenshot 2025-11-15 at 9 29 30 PM" src="https://github.com/user-attachments/assets/3766f372-dbcd-4cf1-94b7-f5e4c33b9ba6" /> | <img width="2375" height="175" alt="image" src="https://github.com/user-attachments/assets/ce253ea9-b48d-4f12-bdd3-9655158d8e9e" /> |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
@@ -51,8 +51,8 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="2253" height="551" alt="image" src="https://github.com/user-attachments/assets/5c4613ce-64fe-4e68-86fd-b3e83bbf3f5c" /> | WIP
+| 1. | <img width="2253" height="551" alt="image" src="https://github.com/user-attachments/assets/5c4613ce-64fe-4e68-86fd-b3e83bbf3f5c" /> | <img width="2368" height="432" alt="image" src="https://github.com/user-attachments/assets/15e9563e-6548-421c-9b29-d2ad55c74080" /> |
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. | 96 GiB | 106 GiB | 
+| 1. | 96 GiB | 98 GiB | 
