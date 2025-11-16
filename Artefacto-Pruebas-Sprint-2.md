@@ -1,3 +1,8 @@
+## Pruebas Manuales. 
+
+1. [PM001 - Layout Lista de Collectors](./pm001-Layout-Lista-Collectors)
+1. [PM002 - Layout Detalle de Collector](./pm002-Detalle-Collector)
+
 
 ## Pruebas Automatizadas
 
