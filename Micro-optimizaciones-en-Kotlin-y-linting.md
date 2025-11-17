@@ -16,17 +16,20 @@ Después:
 
 * **Eliminación de Elementos No Usados:** Como se evidencia en las capturas de pantalla, se procedió a eliminar elementos, `imports` y objetos que estaban declarados pero no se utilizaban en ninguna parte de la aplicación.
 
+**[Link al PR con cambios sugeridos por el Lint](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/49)**
+
+
 <img width="1215" height="812" alt="image" src="https://github.com/user-attachments/assets/8ebd6f68-5dac-4c37-8c91-dcf3e64f2311" />
 
 
-**[Link al PR con cambios sugeridos por el Lint](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/49)**
+* **Implementacion de Cache**: Se implemento un Cache Manager para evitar multiples llamados a la API, tener respuestas rápidas y eviatar ANRs
 
-**[Link al PR para la implementación del Cache](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/51)**
+    - **[Link al PR para la implementación del Cache](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/51)**
 
 
 * **Confirmación de Asincronía (Corrutinas):** Se verifica que la arquitectura del proyecto utiliza **corutinas de Kotlin** desde su concepción. Esto garantiza que las operaciones de larga duración (como llamadas de red o acceso a base de datos) no bloqueen el hilo principal (*main thread*), previniendo errores de tipo ANR (Application Not Responding).
 
-**[Link al network config adapter](https://github.com/jphernandezr1/MISW-4203-Vinilos/blob/main/vinyls/app/src/main/java/com/example/vinyls/network/NetworkServiceAdapter.kt)**
+    - **[Link al network config adapter](https://github.com/jphernandezr1/MISW-4203-Vinilos/blob/main/vinyls/app/src/main/java/com/example/vinyls/network/NetworkServiceAdapter.kt)**
 
 **[Link al PR para la implementación del micro optimizaciones generales](https://github.com/jphernandezr1/MISW-4203-Vinilos/pull/50)**
 estas incluyen optimizacion para el manejo de estados, y de errores en diferentes lugares de la app, agregar un run time, para manejar la cache, y la memoria con mejor estado.
