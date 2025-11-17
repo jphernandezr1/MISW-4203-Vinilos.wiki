@@ -63,4 +63,22 @@ Es notable que después de la implementación de micro optimizaciones también o
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
 | 1. | 96 GiB | 98 GiB | 
-| 1. | 91 GiB | 92 GiB | 
+| 1. | 89 GiB | 92 GiB | 
+
+## Conclusiones del Análisis de Perfilamiento 
+
+Después de realizar las pruebas de perfilamiento comparativo, se establecen las siguientes conclusiones sobre el rendimiento de la aplicación y el impacto de las micro optimizaciones:
+
+### Impacto Directo de las Micro optimizaciones
+
+Mejora de Recursos: Las microoptimizaciones implementadas generaron mejoras medibles en el desempeño, específicamente en el uso de memoria y, de forma ligera,  en el uso de CPU.
+
+### Fragmentación y Comportamiento del Dispositivo
+
+- La gama (o costo) del dispositivo afecta de forma determinante el comportamiento de la aplicación y la experiencia de usuario.
+
+- La fragmentación del ecosistema Android, incluso entre versiones con el mismo código base, es un factor determinante en el comportamiento de la aplicación.
+
+### Limitantes en los Resultados
+
+Algunas optimizaciones clave y medibles (como la implementación de Corrutinas) fueron integradas tempranamente en el proceso de desarrollo. Debido a que el código ya partía de una base funcional y parcialmente optimizada, esto pudo haber mitigado la obtención de mejores resultados  en la etapa de microoptimización final.
