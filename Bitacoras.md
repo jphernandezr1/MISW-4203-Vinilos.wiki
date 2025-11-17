@@ -20,5 +20,8 @@ https://github.com/user-attachments/assets/e1fcbdc6-5783-4fe8-8174-68eb9f49d81e
 
 - Bitácora Semana 5
 - Bitácora Semana 6
+
+ https://youtu.be/-HCC3Mjevxs
+
 - Bitácora Semana 7
 - Bitácora Semana 8
