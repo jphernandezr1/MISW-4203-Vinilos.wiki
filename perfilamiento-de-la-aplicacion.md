@@ -25,7 +25,7 @@ Se utilizaron los siguientes dispositivos físicos para la recolección de datos
 ID Dispositivo | Marca / Modelo | Memoria RAM | Sistema Operativo | CPU | Batería
 -- | -- | -- | -- | -- | --
 1 | Nokia G50 | 4 GB | Android 11 | Qualcomm Snapdragon 480  | 5000 mAh
-
+2 | Xiaomi Poco X7 Pr | 8 GB | Android 12 |  MediaTek Dimensity 8400 | 6000 mAh
 ## Comprender Resultados Obtenidos
 
 ### Comportamiento General de la vista de inicio (Catalogo de Albumes)
@@ -46,6 +46,8 @@ Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son cau
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
 | 1. | 4%  | 1 % | 
+| 1. | 5%  | 1 % | 
+
 
 Es notable que después de la implementación de micro optimizaciones también optimiza el uso de CPU. Esta reducción se atribuye a dos factores clave:
 
@@ -61,3 +63,4 @@ Es notable que después de la implementación de micro optimizaciones también o
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
 | 1. | 96 GiB | 98 GiB | 
+| 1. | 91 GiB | 92 GiB | 
