@@ -9,6 +9,9 @@
 - [Bitacora 5](https://uniandes-my.sharepoint.com/:v:/g/personal/e_leal1_uniandes_edu_co/EQnTVC-k1BNDmftuL5q0FJ4BormOXBp1pZ0VJcgFSH6iMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=C7ULah)
 - [Bitacora 6](https://youtu.be/-HCC3Mjevxs)
 
+## Reflexión de la estimación de la iteración 1
+
+En la iteración 1, se cumplieron los objetivos propuestos sin ningún contratiempo, puesto que todas las HU necesarias fueron completadas y la documentación y tareas transversales fueron acabadas también, se espera que para esta iteración se cumplan todas las tareas sin ningún contratiempo.
 
 ## Grafica de Velocidad del Sprint
 
