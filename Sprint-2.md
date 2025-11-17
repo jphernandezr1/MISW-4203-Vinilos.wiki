@@ -7,7 +7,7 @@
 ## Bitacoras
 
 - [Bitacora 5](https://uniandes-my.sharepoint.com/:v:/g/personal/e_leal1_uniandes_edu_co/EQnTVC-k1BNDmftuL5q0FJ4BormOXBp1pZ0VJcgFSH6iMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=C7ULah)
-- [Bitacora 6](https://youtu.be/-HCC3Mjevxs)
+- [Bitacora 6](puedes abrirlo https://uniandes-my.sharepoint.com/:v:/g/personal/jp_hernandezr1_uniandes_edu_co/IQDwoXxs5_QWQ6B1grjUnuggAdBz3sQi0uACHU73BRkxI5U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TlafEa)
 
 ## Reflexión de la estimación de la iteración 1
 
