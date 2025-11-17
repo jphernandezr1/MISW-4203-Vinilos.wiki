@@ -12,6 +12,6 @@
 
 ## Grafica de Velocidad del Sprint
 
-Tomado de GitHub. Se completaron 5 Tareas para esta entrega
+Tomado de GitHub. Se completaron 8 Tareas para esta entrega
 
-<img width="1211" height="701" alt="image" src="https://github.com/user-attachments/assets/1329ae44-4b32-490c-a70f-2fad52b5f29d" />
+<img width="1216" height="802" alt="image" src="https://github.com/user-attachments/assets/cef87597-b9b6-4a38-9b0b-4bf8247db6e9" />
