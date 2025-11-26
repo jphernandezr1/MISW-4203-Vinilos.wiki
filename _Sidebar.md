@@ -20,3 +20,5 @@
         - [Artefacto de Pruebas](./Artefacto-Pruebas-Sprint-2)  
         - [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
 - [Sprint 3](./Sprint-3)
+    - [Estrategia de Pruebas](./Estrategia-de-pruebas-Sprint-2) 
+        1. [Artefacto de Pruebas](./Artefacto-Pruebas-Sprint-2) 
