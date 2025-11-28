@@ -12,19 +12,24 @@ El objetivo de esta prueba es validar la funcionalidad y la interfaz de agregar 
 ## Pasos para la Ejecución de la Prueba
 
 - Ejecutar la aplicación en el dispositivo 
-- Una vez cargada la aplicación hacer click en el botón "Collectors"
-- Esperar a se se cargue la información del Listado de Collectors
-- La ventana de Listado de Álbumes deber ser visible.
+- Una vez cargada la aplicación hacer click en el botón "Catalog"
+- Esperar a se se cargue la pantalla
+- Una vez cargada hacer click en el botón "Agregar Album"
+- Esperar a se se cargue la pantalla
+- Rellenar los campos requeridos
+- Guardar Album
+- Volver a la pantalla Catalog
+- El nuevo album debe estar listado en la pantalla catalog.
 
 ## Resultados Esperados
 
-Navegar a la pantalla de lista de collector y que los componentes sean renderizádos.
+Navegar a la pantalla de lista de álbumes, agregar un nuevo album, y que el nuevo album sea renderizádo.
 
 
 ## Resultados
 
 ### Resultado exitoso
-[Video Youtube](https://youtube.com/shorts/ifoBBRPjC6w)
+[Video Youtube](https://youtu.be/C_WfbJWLyYs)
 
 
 ## Issues reportados
