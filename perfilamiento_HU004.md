@@ -26,7 +26,7 @@ ID Dispositivo | Marca / Modelo | Memoria RAM | Sistema Operativo | CPU | Bater�
 
 | ID | Antes | Después | 
 | -- | ------ | ------ |  
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e6f81fa8-98d3-48e9-a07e-bfe4e0cfbbe4" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e6f81fa8-98d3-48e9-a07e-bfe4e0cfbbe4" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/1823b108-8ae2-40a7-bff1-22e3cecb1a5d" /> |
 
 
 ### Uso de CPU
@@ -35,11 +35,12 @@ Se observa picos de uso de CPU que no superan el 3%, los cuales se dan al cambia
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/170c1beb-ae7a-493d-8513-e9b1cc3cb176" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/170c1beb-ae7a-493d-8513-e9b1cc3cb176" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/673b4d24-d6af-41fa-a016-a24c2e688ab4" />
+ |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
-| 1. | 1% |  | 
+| 1. | 1% | 1% | 
 
 
 ### Uso de Memoria
@@ -48,9 +49,10 @@ En cuanto a uso de memoria se notan picos de hasta 88MB
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2eb45c4f-fbd7-4030-97d7-4bf2abaf4230" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2eb45c4f-fbd7-4030-97d7-4bf2abaf4230" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0333b0c-72f2-475f-89e7-b8b60171c3b4" />
+ |
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. | 86GB |  | 
+| 1. | 86GB | 87GB | 
 
