@@ -63,15 +63,4 @@ Sistema | Funcional | Pruebas E2E con Espresso | 1, 2, 4
 Sistema | Exploratoria | Manual | 1, 2, 3, 6
 Sistema | Caja Negra | Monkey Tests (Firebase Test Lab) | 3, 5
 
-## Analisis de desempeño:
-
-Durante este sprint, el enfoque principal fue la optimización del rendimiento para prevenir errores ANR.
-
-Las tareas clave fueron:
-
-Implementación de micro optimizaciones: Se aplicaron diversas mejoras a nivel de código para optimizar el rendimiento y la respuesta de la aplicación.
-
-Perfilamiento comparativo: Se utilizó el Android Profiler para medir el rendimiento de la aplicación (CPU y memoria) antes y después de implementar las optimizaciones.
-
-Todos los resultados y las gráficas comparativas de este análisis están disponibles en la página '[Micro-optimizaciones](https://github.com/jphernandezr1/MISW-4203-Vinilos/wiki/Micro-optimizaciones-en-Kotlin-y-linting)' de la wiki del proyecto.
-
+## Pruebas de Reconocimiento 
