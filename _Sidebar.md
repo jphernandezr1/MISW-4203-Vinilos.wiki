@@ -24,3 +24,5 @@
         1. [Artefacto de Pruebas](./Artefacto-Pruebas-Sprint-3) 
     - [Perfilamiento de la aplicación](./perfilamiento-de-la-aplicacion-sprint-3)  
     - [Micro optimizaciones linting](Micro-optimizaciones-Sprint-3)
+    - [Reporte accesibilidad](Accesibilidad-Sprint-3)
+
