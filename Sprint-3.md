@@ -12,3 +12,7 @@
 ## Reflexion de la estimación de la iteración 2
 
 ## Grafica Burn Down
+
+Se observa que el backlog a quedado vacío y se han completado todas las Historias de Usuario estipuladas para la entrega del sprint 3
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/b9ab61dd-ef57-44ab-9c92-75fdcadb4feb" />
