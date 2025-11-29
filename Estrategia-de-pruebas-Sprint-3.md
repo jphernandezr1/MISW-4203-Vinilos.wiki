@@ -64,3 +64,11 @@ Sistema | Exploratoria | Manual | 1, 2, 3, 6
 Sistema | Caja Negra | Monkey Tests (Firebase Test Lab) | 3, 5
 
 ## Pruebas de Reconocimiento 
+
+Para la entrega de este sprint, se llevó a cabo una verificación exhaustiva de la estabilidad y la interfaz de usuario mediante dos metodologías de pruebas de exploración automatizada:
+
+Monkey Test (ADB Monkey): Ejecutadas utilizando la herramienta ADB Monkey para evaluar la estabilidad de la aplicación bajo entradas aleatorias.
+
+Pruebas de Exploración (Firebase Test Lab): Se utilizaron las capacidades de Firebase Test Lab con RoboTest para realizar una navegación automatizada y sistemática de la interfaz, identificando fallos y problemas de accesibilidad.
+
+Los resultados detallados de la ejecución de ambas pruebas se encuentran disponibles en los siguientes enlaces:
