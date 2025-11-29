@@ -11,6 +11,14 @@
 
 ## Reflexion de la estimación de la iteración 2
 
+Categoría | Puntos de Mejora y Acción
+-- | --
+ Por Mejorar | Compromiso con la Planificación: Reforzar el compromiso individual para cumplir con las fechas de entrega estipuladas.
+ Dejar de Hacer | <ol> <li>Falta de Transparencia en el Estado: Dejar de omitir la comunicación oportuna sobre el estado actual del trabajo.</li> <li> Dejar de esperar hasta el último momento para comunicar si se puede o no contar con la ayuda de un miembro para la entrega final </li> </ol> |
+ Continuar | Calidad del Código: Seguir manteniendo el estándar de entregar código funcional y de alta calidad.
+
+
+
 ## Grafica Burn Down
 
 Se observa que el backlog a quedado vacío y se han completado todas las Historias de Usuario estipuladas para la entrega del sprint 3
