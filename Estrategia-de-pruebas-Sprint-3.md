@@ -37,7 +37,7 @@ Sprint | Actividades Principales | Recursos
 :-- | -- | --
 Sprint 1 |<ul> <li> Configuración del entorno de pruebas local en los computadores personales.</li> <li> Configuración del repositorio de código y proyecto Espresso. </li> <li> Ejecución de pruebas manuales exploratorias iniciales para entender el flujo de la app. </li> <li>Diseño de los primeros casos de prueba E2E para flujos de creación y listado de álbumes.</li> </ul>| 4 integrantes × 4 h/semana
 Sprint 2 | <ul> <li> Ampliación de pruebas E2E con Espresso, cubriendo flujo de coleccionistas y detalle de álbumes. </li> <li> Perfilamiento de la aplicación. </li> <li> Registro y priorización de defectos detectados. </li>  <li> Validación de regresiones manuales.</li> </ul> | 4 integrantes × 4 h/semana
-Sprint 3 | <ul> <li> Refinamiento de scripts E2E para cubrir integración entre álbumes y tracks. </li> <li>Ejecución de pruebas de cierre y regresión manual.</li> <li> Consolidación de resultados, métricas y documentación de hallazgos. </li> <li> Presentación del informe final de pruebas.</li> <li> Ejecución de pruebas automáticas de estabilidad con Firebase Test Lab (Monkey) </li><ul> | 4 integrantes × 4 h/semana
+Sprint 3 | <ul> <li> Refinamiento de scripts E2E para cubrir integración entre álbumes y tracks. </li> <li>Ejecución de pruebas de cierre.</li> <li> Consolidación de resultados, métricas y documentación de hallazgos. </li> <li> Presentación del informe final de pruebas.</li> <li> Ejecución de pruebas automáticas de estabilidad con Firebase Test Lab (Monkey) </li> <li> Ejecución de pruebas de accesibilidad. </li><ul> | 2 integrantes × 6 h/semana
 
 
 ### Presupuesto pruebas
