@@ -22,7 +22,7 @@ Navegar a la pantalla de detalle de Artista y que los componentes sean renderiz√
 ## Resultados
 
 ### Resultado exitoso
-[Screen_recording_20251129_110133.webm](https://github.com/user-attachments/assets/ecf9ac4d-3546-4595-95fb-30cb493e18b8)
+[Screen_recording_20251129_110133.webm](https://github.com/user-attachments/assets/3be97f52-2980-4d91-92a5-b536b6b818a5)
 
 
 ## Issues reportados
