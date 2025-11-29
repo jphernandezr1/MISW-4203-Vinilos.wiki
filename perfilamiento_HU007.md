@@ -29,7 +29,7 @@ También hay pequeños incrementos al realizar inputs de teclado al rellenar los
 
 | ID | Antes | Después | 
 | -- | ------ | ------ |  
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bcf1ecc-d390-4984-b68a-86e5c4a66a5d" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0dfb0bc4-c5b0-40b2-a7ad-03f53cdf5a5f" /> |  |
 
 
 ### Uso de CPU
