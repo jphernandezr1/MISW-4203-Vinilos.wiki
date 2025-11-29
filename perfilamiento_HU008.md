@@ -29,7 +29,7 @@ Similar al perfilamiento de la HU007, hay pequeños picos al realizar inputs.
 
 | ID | Antes | Después | 
 | -- | ------ | ------ |  
-| 1. | <img width="100%" height="auto" alt="Screenshot 2025-11-29 at 1 31 02 PM" src="https://github.com/user-attachments/assets/f253e588-dd4c-44e7-a7f1-96238ca9a824" /> |  |
+| 1. | <img width="100%" height="auto" alt="Screenshot 2025-11-29 at 1 31 02 PM" src="https://github.com/user-attachments/assets/f253e588-dd4c-44e7-a7f1-96238ca9a824" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/bbf54582-2c64-4cb2-84be-10bfb96914b4" />  |
 
 
 ### Uso de CPU
@@ -37,19 +37,19 @@ Similar al perfilamiento de la HU007, hay pequeños picos al realizar inputs.
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/869656aa-9619-48bd-8ea5-5ca3e68a8549" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/869656aa-9619-48bd-8ea5-5ca3e68a8549" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/52ba554e-f10e-4573-9231-28c3c51c5636" /> |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
-| 1. | 1% |  | 
+| 1. | 1% | 1% | 
 
 
 ### Uso de Memoria
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e797fa3b-c9c2-4a6d-8ddd-c433c8a5166f" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e797fa3b-c9c2-4a6d-8ddd-c433c8a5166f" /> | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f28a03ce-3efb-44b4-a50d-27dff28602aa" /> |
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. | 85.1GB |  | 
+| 1. | 85.1GB | 98.4GB | 
