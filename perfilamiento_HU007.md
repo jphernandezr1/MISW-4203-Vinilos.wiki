@@ -9,7 +9,6 @@ Para asegurar la consistencia de los datos, la prueba seguirá la siguiente ruta
 Las métricas principales que se obtendrán son:
 
 1.  Consumo de Memoria
-1.  Consumo de Energía
 1.  Uso de CPU
 
 ### Dispositivos y Especificaciones
@@ -24,37 +23,34 @@ ID Dispositivo | Marca / Modelo | Memoria RAM | Sistema Operativo | CPU | Bater�
 
 ### Comportamiento General de la vista de inicio (Catalogo de Albumes)
 
+EN el comportamiento general se marca con lineas rojas los picos de uso de cpu y memoria que se deben a los cambios de pantalla.
+
+También hay pequeños incrementos al realizar inputs de teclado al rellenar los campos para crear el album.
+
 | ID | Antes | Después | 
 | -- | ------ | ------ |  
-| 1. |  |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0bcf1ecc-d390-4984-b68a-86e5c4a66a5d" /> |  |
 
 
 ### Uso de CPU
 
-Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son causados al cambiar de pantalla.
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. |  |  |
+| 1. | <img width="2476" height="163" alt="image" src="https://github.com/user-attachments/assets/4ea5add4-ca19-4cd3-b244-1f09083e97f3" /> |  |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
-| 1. |  |  | 
-| 1. |  |  | 
+| 1. | 1% |  | 
 
-
-Es notable que después de la implementación de micro optimizaciones también optimiza el uso de CPU. Esta reducción se atribuye a dos factores clave:
-
-1.  Una disminución en el número de invocaciones a métodos.
-1.  La eliminación de librerías que no estaban en uso.
 
 ### Uso de Memoria
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. |  |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/7d315042-98a9-4183-bb55-56ff97a606b4" />  |  |
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. |  |  | 
-| 1. |  |  | 
+| 1. | 84.9GB |  | 
+ 
