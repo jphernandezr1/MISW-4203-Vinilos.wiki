@@ -8,11 +8,12 @@ El objetivo de esta prueba es validar la funcionalidad y la interfaz del Detalle
 
 ## Pasos para la Ejecución de la Prueba
 
-- Ejecutar la aplicación en el dispositivo 
-- Esperar a se se cargue la información del Listado de Albumes.
+- Ejecutar la suite de pruebas en Android Studio. 
+- Esperar a que se cargue la información del Listado de Álbumes.
 - Click en Artists.
 - Click en uno de los Artistas.
 - El screen de Album debe ser visible y mostrar la información del Artista.
+- Las pruebas deben ser aprobadas sin ningún problema.
 
 ## Resultados Esperados
 
