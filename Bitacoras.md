@@ -24,4 +24,9 @@ https://github.com/user-attachments/assets/e1fcbdc6-5783-4fe8-8174-68eb9f49d81e
  https://youtu.be/-HCC3Mjevxs
 
 - Bitácora Semana 7
-- Bitácora Semana 8
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/jp_hernandezr1_uniandes_edu_co/IQAuriHXJ_xdQbs8TJdkpAWVAYwJSBbbWQeZ17M1sRDy7Fk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Pu0jnw
+
+- Bitácora Semana 8 
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/jp_hernandezr1_uniandes_edu_co/IQBoOSeJBNm6SLUo2LZwdEwsAQW-KBO2h6KDeC_-kkt5ofA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6OEaHq
