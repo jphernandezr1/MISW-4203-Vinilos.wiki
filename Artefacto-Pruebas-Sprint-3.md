@@ -1,8 +1,8 @@
 ## Pruebas Manuales. 
 
 1. [PM006 - Layout Agregar Albumes](./pm006-Layout-add-album)
-1. [PM007 - Layout Detalle de Artista](./pm007-detail-artist)
-1. [PM008 - Layout Add track to Album](./pm008-add-track-album)
+1. [PM007 - Layout Detalle de Artista](./pm007-Layout-Lista-DetalleArtista)
+1. [PM008 - Layout Add track to Album](./pm008-add-track-to-album)
 
 
 
