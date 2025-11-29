@@ -35,9 +35,7 @@ Se observa picos de uso de CPU que no superan el 3%, los cuales se dan al cambia
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | 
-<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/170c1beb-ae7a-493d-8513-e9b1cc3cb176" />
- |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/170c1beb-ae7a-493d-8513-e9b1cc3cb176" /> |  |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
@@ -46,11 +44,13 @@ Se observa picos de uso de CPU que no superan el 3%, los cuales se dan al cambia
 
 ### Uso de Memoria
 
+En cuanto a uso de memoria se notan picos de hasta 88MB
+
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. |  |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2eb45c4f-fbd7-4030-97d7-4bf2abaf4230" /> |  |
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. |  |  | 
+| 1. | 86GB |  | 
 
