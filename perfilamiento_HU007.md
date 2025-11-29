@@ -37,7 +37,7 @@ También hay pequeños incrementos al realizar inputs de teclado al rellenar los
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. | <img width="2476" height="163" alt="image" src="https://github.com/user-attachments/assets/4ea5add4-ca19-4cd3-b244-1f09083e97f3" /> |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4ea5add4-ca19-4cd3-b244-1f09083e97f3" /> |  |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
