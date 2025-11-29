@@ -22,3 +22,4 @@
 - [Sprint 3](./Sprint-3)
     - [Estrategia de Pruebas](./Estrategia-de-pruebas-Sprint-3) 
         1. [Artefacto de Pruebas](./Artefacto-Pruebas-Sprint-3) 
+    - [Perfilamiento de la aplicación](./perfilamiento-de-la-aplicacion-sprint-3)  
