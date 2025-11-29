@@ -1,5 +1,11 @@
 ## Resultados de las pruebas de Monkey test
 
+A continuación, se presenta el resumen de los hallazgos tras la ejecución del Monkey Test utilizando ADB monkey en la aplicación Vinyls:
+
+comando usado:
+```sh
+ adb shell monkey -p com.example.vinyls -v 100
+```
 
 ```sh
 
@@ -46,3 +52,12 @@ Events injected: 100
 // Monkey finished
 
 ```
+
+### Hallazgos Principales
+
+1.  Se detectó un error de bloqueo en la interfaz. Al intentar interactuar con un campo de búsqueda, la herramienta Monkey quedó atascada, enviando eventos repetidamente a dicho campo (input) sin poder avanzar a otras áreas de la aplicación.
+
+    <img width="354" height="737" alt="image" src="https://github.com/user-attachments/assets/6f209193-edf6-4b38-9751-eabe264c0eed" />
+
+
+2. Se registró un intento de la herramienta por agregar un archivo que resultó en una excepción de tipo EACCES (Permission denied). Esto indica un problema en la gestión de permisos de lectura/escritura de la aplicación o del dispositivo bajo el contexto del Monkey Test.
