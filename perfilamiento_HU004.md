@@ -26,27 +26,23 @@ ID Dispositivo | Marca / Modelo | Memoria RAM | Sistema Operativo | CPU | Bater�
 
 | ID | Antes | Después | 
 | -- | ------ | ------ |  
-| 1. |  |  |
+| 1. | <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e6f81fa8-98d3-48e9-a07e-bfe4e0cfbbe4" /> |  |
 
 
 ### Uso de CPU
 
-Marcado con lineas rojas se observa los picos de uso de CPU, estos picos son causados al cambiar de pantalla.
+Se observa picos de uso de CPU que no superan el 3%, los cuales se dan al cambiar de pantalla.
 
 | ID | Antes | Después | 
 | -- | ------ | ------ | 
-| 1. |  |  |
+| 1. | 
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/170c1beb-ae7a-493d-8513-e9b1cc3cb176" />
+ |  |
 
 | ID | AVG Uso de CPU - Antes | AVG Uso de CPU - Después | 
 | -- | ------ | ------ | 
-| 1. |  |  | 
-| 1. |  |  | 
+| 1. | 1% |  | 
 
-
-Es notable que después de la implementación de micro optimizaciones también optimiza el uso de CPU. Esta reducción se atribuye a dos factores clave:
-
-1.  Una disminución en el número de invocaciones a métodos.
-1.  La eliminación de librerías que no estaban en uso.
 
 ### Uso de Memoria
 
@@ -56,6 +52,5 @@ Es notable que después de la implementación de micro optimizaciones también o
 
 | ID | AVG Uso de Memoria - Antes | AVG Uso de Memoria - Después | 
 | -- | ------ | ------ | 
-| 1. |  |  | 
 | 1. |  |  | 
 
