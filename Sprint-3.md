@@ -6,8 +6,8 @@
 
 ## Bitacoras
 
-- [Bitacora Semana 7]()
-- [Bitacora Semana 8]()
+- [Bitacora Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/jp_hernandezr1_uniandes_edu_co/IQAuriHXJ_xdQbs8TJdkpAWVAYwJSBbbWQeZ17M1sRDy7Fk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Pu0jnw)
+- [Bitacora Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/jp_hernandezr1_uniandes_edu_co/IQBoOSeJBNm6SLUo2LZwdEwsAQW-KBO2h6KDeC_-kkt5ofA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6OEaHq)
 
 ## Reflexion de la estimación de la iteración 2
 
