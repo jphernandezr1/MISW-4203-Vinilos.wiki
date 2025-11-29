@@ -17,4 +17,5 @@
 ## Pruebas de Reconocimiento
 
 - [Pruebas Monkey](./Monkey-test-vinyls)
+- [Pruebas Exploratorias](./Pruebas-Exploratorias-Ripper-Firebase)
 
