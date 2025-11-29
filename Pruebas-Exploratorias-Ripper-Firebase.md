@@ -11,3 +11,7 @@ A continuación, se adjuntan las capturas de pantalla que documentan el recorrid
 
 <img width="1336" height="376" alt="image" src="https://github.com/user-attachments/assets/b581e244-5680-4f7e-b8a2-f6b867270a05" />
 
+
+### Gráfico de rastreo
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/df43b5b2-cf09-46d9-ab33-b56d6ca540d6" />
